@@ -1,0 +1,13 @@
+{
+  "name": "joshua-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "artifacts/portfolio"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=artifacts/portfolio",
+    "build": "npm run build --workspace=artifacts/portfolio",
+    "serve": "npm run serve --workspace=artifacts/portfolio"
+  }
+}
